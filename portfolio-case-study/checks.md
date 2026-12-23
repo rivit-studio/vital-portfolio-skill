@@ -1,10 +1,11 @@
 # The five checks
 
-Rate each check Strong, Partial or Missing, and give one line of evidence from the material.
+Rate each check Strong, Partial, Missing or Not assessed, and give one line of evidence from the material.
 
 - **Strong**: the pass condition is met and no red flag applies.
 - **Partial**: some of it is there, or a red flag applies.
-- **Missing**: the material shows none of it.
+- **Missing**: you looked, and the material shows none of it.
+- **Not assessed**: you could not inspect what the check depends on. Say what you could not see. Never use it to avoid a hard rating.
 
 The checks are based on Vitor Amaral's five portfolio tips in "Product Design in 2027" (Tom Scott, Verified Insider, 22 December 2026). The pass conditions, questions and red flags are an interpretation of those tips. Change them to match the bar of the roles the person is going for.
 

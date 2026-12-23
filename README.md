@@ -4,7 +4,7 @@
 
 This repo holds `portfolio-case-study`, a Claude skill that builds or reviews a product design portfolio case study. It holds the work to five checks and never invents results: when a fact is missing, it asks.
 
-**Status:** first draft. The skill's structure is validated, but it has not been tuned against real case studies yet. Run the [test prompts](#test-it) and adjust `checks.md` to your own bar.
+**Status:** first draft. The skill's structure is validated, and it has had one trial review on a live portfolio. It has not been tested in fresh sessions yet. Run the [test prompts](#test-it) and adjust `checks.md` to your own bar.
 
 ## What it does
 
@@ -104,7 +104,9 @@ Or call it by name. In Claude Code, anything typed after the command is passed t
 
 In the Claude apps, type `/` and pick the skill, or name it in your request.
 
-Every run hands back the same four parts in the same order: a one-sentence verdict, a scorecard that rates each check Strong, Partial or Missing with a line of evidence, the top three fixes, and the open questions only you can answer. Build mode puts the drafted case study first.
+Every run hands back the same four parts in the same order: a one-sentence verdict, a scorecard that rates each check Strong, Partial, Missing or Not assessed with a line of evidence, the top three fixes, and the open questions only you can answer. Build mode puts the drafted case study first.
+
+Point it at a whole portfolio and it reads every case study, scores one in full, and adds the patterns it found across the rest.
 
 ## Test it
 
