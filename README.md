@@ -131,7 +131,7 @@ After any edit, copy the folder into your skills folder again, or upload a new v
 
 ## Working on this repo
 
-`main` is the released version. `dev` is the base for new work: branch off `dev`, and open pull requests into `dev`.
+`prod` is the released version. `dev` is the base for new work: branch off `dev`, and open pull requests into `dev`.
 
 ## Credits and references
 
